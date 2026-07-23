@@ -5,10 +5,10 @@ I studied in Mahatma Gandhi Memorial Model School, Ayiroor, Varkala, TVM. I had 
 
 The languages I currently know are,
 
-- --> Python
- - --> Java
- - --> C++
- - --> HTML
+-  Python
+ -  Java
+ -  C++
+ -  HTML
 
 My interests includes 
 
