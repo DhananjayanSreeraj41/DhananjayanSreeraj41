@@ -12,6 +12,6 @@ The languages I currently know are,
 
 My interests includes 
 
- --> Software programming.
- --> Web Designing and developing.
- --> Learning about new technologies.
+ - Software programming.
+ - Web Designing and developing.
+ - Learning about new technologies.
